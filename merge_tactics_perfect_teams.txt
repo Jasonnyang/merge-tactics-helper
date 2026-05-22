@@ -1,0 +1,307 @@
+Total valid 6-troop teams activating 6 traits at 2-stack each: 113
+
+Distinct trait-set combinations: 95
+
+Traits: Ace + Assassin + Clan + Goblin + Marksman + Superstar  (1 team)
+  - Goblins, Bandit, Archer Queen, Archers, Dart Goblin, P.E.K.K.A
+
+Traits: Ace + Assassin + Clan + Goblin + Marksman + Tank  (1 team)
+  - Goblins, Bandit, Valkyrie, Archers, Dart Goblin, Monk
+
+Traits: Ace + Assassin + Clan + Goblin + Superstar + Tank  (1 team)
+  - Goblins, Bandit, Goblin Machine, Valkyrie, Archer Queen, Monk
+
+Traits: Ace + Assassin + Clan + Goblin + Superstar + Warrior  (1 team)
+  - Goblins, Goblin Demolisher, Bandit, Barbarians, Archer Queen, P.E.K.K.A
+
+Traits: Ace + Assassin + Clan + Goblin + Tank + Warrior  (1 team)
+  - Goblins, Goblin Demolisher, Bandit, Valkyrie, Barbarians, Monk
+
+Traits: Ace + Assassin + Clan + Marksman + Noble + Superstar  (1 team)
+  - Bandit, Golden Knight, Musketeer, Archer Queen, Archers, P.E.K.K.A
+
+Traits: Ace + Assassin + Clan + Marksman + Noble + Tank  (1 team)
+  - Bandit, Golden Knight, Musketeer, Valkyrie, Archers, Monk
+
+Traits: Ace + Assassin + Clan + Noble + Superstar + Tank  (1 team)
+  - Bandit, Golden Knight, Knight, Valkyrie, Archer Queen, P.E.K.K.A
+
+Traits: Ace + Assassin + Clan + Noble + Superstar + Warrior  (1 team)
+  - Bandit, Prince, Golden Knight, Barbarians, Archer Queen, P.E.K.K.A
+
+Traits: Ace + Assassin + Clan + Noble + Tank + Warrior  (1 team)
+  - Bandit, Prince, Golden Knight, Valkyrie, Barbarians, Monk
+
+Traits: Ace + Assassin + Clan + Superstar + Tank + Undead  (1 team)
+  - Bandit, Royal Ghost, Valkyrie, Archer Queen, P.E.K.K.A, Giant Skeleton
+
+Traits: Ace + Assassin + Clan + Superstar + Undead + Warrior  (1 team)
+  - Bandit, Royal Ghost, Barbarians, Archer Queen, P.E.K.K.A, Skeleton King
+
+Traits: Ace + Assassin + Clan + Tank + Undead + Warrior  (1 team)
+  - Bandit, Royal Ghost, Valkyrie, Barbarians, Monk, Skeleton King
+
+Traits: Ace + Assassin + Dragon + Fire + Hinder + Undead  (1 team)
+  - Bandit, Royal Ghost, Executioner, Baby Dragon, Skeleton Dragons, Wizard
+
+Traits: Ace + Assassin + Goblin + Hinder + Marksman + Noble  (1 team)
+  - Goblins, Bandit, Musketeer, Princess, Dart Goblin, Executioner
+
+Traits: Ace + Assassin + Goblin + Hinder + Noble + Superstar  (1 team)
+  - Goblins, Golden Knight, Princess, Goblin Machine, P.E.K.K.A, Executioner
+
+Traits: Ace + Assassin + Goblin + Hinder + Noble + Warrior  (1 team)
+  - Goblins, Goblin Demolisher, Bandit, Prince, Princess, Executioner
+
+Traits: Ace + Assassin + Goblin + Hinder + Superstar + Undead  (1 team)
+  - Goblins, Royal Ghost, Goblin Machine, P.E.K.K.A, Witch, Executioner
+
+Traits: Ace + Assassin + Goblin + Hinder + Undead + Warrior  (1 team)
+  - Goblins, Goblin Demolisher, Bandit, Witch, Executioner, Skeleton King
+
+Traits: Ace + Assassin + Goblin + Marksman + Noble + Superstar  (1 team)
+  - Bandit, Golden Knight, Musketeer, Goblin Machine, Dart Goblin, P.E.K.K.A
+
+Traits: Ace + Assassin + Goblin + Marksman + Noble + Tank  (1 team)
+  - Goblins, Bandit, Musketeer, Knight, Dart Goblin, Monk
+
+Traits: Ace + Assassin + Goblin + Marksman + Superstar + Titan  (1 team)
+  - Goblins, Bandit, Dart Goblin, Giant, Royal Giant, P.E.K.K.A
+
+Traits: Ace + Assassin + Goblin + Noble + Superstar + Tank  (1 team)
+  - Goblins, Golden Knight, Knight, Goblin Machine, Monk, P.E.K.K.A
+
+Traits: Ace + Assassin + Goblin + Noble + Superstar + Warrior  (1 team)
+  - Goblin Demolisher, Bandit, Prince, Golden Knight, Goblin Machine, P.E.K.K.A
+
+Traits: Ace + Assassin + Goblin + Noble + Tank + Warrior  (1 team)
+  - Goblins, Goblin Demolisher, Bandit, Prince, Knight, Monk
+
+Traits: Ace + Assassin + Goblin + Superstar + Tank + Undead  (1 team)
+  - Goblins, Royal Ghost, Goblin Machine, Monk, P.E.K.K.A, Giant Skeleton
+
+Traits: Ace + Assassin + Goblin + Superstar + Undead + Warrior  (1 team)
+  - Goblin Demolisher, Bandit, Royal Ghost, Goblin Machine, P.E.K.K.A, Skeleton King
+
+Traits: Ace + Assassin + Goblin + Tank + Undead + Warrior  (1 team)
+  - Goblins, Goblin Demolisher, Bandit, Monk, Skeleton King, Giant Skeleton
+
+Traits: Ace + Assassin + Hinder + Noble + Tank + Undead  (6 teams)
+  - Bandit, Golden Knight, Princess, Monk, Witch, Giant Skeleton
+  - Bandit, Golden Knight, Knight, Witch, Executioner, Giant Skeleton
+  - Bandit, Royal Ghost, Princess, Knight, Monk, Witch
+  - Bandit, Royal Ghost, Princess, Knight, Executioner, Giant Skeleton
+  - Golden Knight, Royal Ghost, Princess, Monk, Executioner, Giant Skeleton
+  - Golden Knight, Royal Ghost, Knight, Monk, Witch, Executioner
+
+Traits: Ace + Assassin + Hinder + Noble + Undead + Warrior  (2 teams)
+  - Bandit, Prince, Golden Knight, Witch, Executioner, Skeleton King
+  - Bandit, Prince, Royal Ghost, Princess, Executioner, Skeleton King
+
+Traits: Ace + Assassin + Marksman + Noble + Superstar + Titan  (1 team)
+  - Bandit, Golden Knight, Musketeer, Giant, Royal Giant, P.E.K.K.A
+
+Traits: Ace + Assassin + Noble + Tank + Undead + Warrior  (2 teams)
+  - Bandit, Prince, Golden Knight, Monk, Skeleton King, Giant Skeleton
+  - Bandit, Prince, Royal Ghost, Knight, Monk, Skeleton King
+
+Traits: Ace + Clan + Goblin + Marksman + Superstar + Tank  (1 team)
+  - Goblin Machine, Valkyrie, Archers, Dart Goblin, Monk, P.E.K.K.A
+
+Traits: Ace + Clan + Goblin + Superstar + Tank + Warrior  (1 team)
+  - Goblin Demolisher, Goblin Machine, Valkyrie, Barbarians, Monk, P.E.K.K.A
+
+Traits: Ace + Clan + Hinder + Marksman + Noble + Superstar  (1 team)
+  - Musketeer, Princess, Archer Queen, Archers, P.E.K.K.A, Executioner
+
+Traits: Ace + Clan + Hinder + Marksman + Noble + Tank  (1 team)
+  - Musketeer, Princess, Valkyrie, Archers, Monk, Executioner
+
+Traits: Ace + Clan + Hinder + Noble + Superstar + Tank  (1 team)
+  - Princess, Knight, Valkyrie, Archer Queen, P.E.K.K.A, Executioner
+
+Traits: Ace + Clan + Hinder + Noble + Superstar + Warrior  (1 team)
+  - Prince, Princess, Barbarians, Archer Queen, P.E.K.K.A, Executioner
+
+Traits: Ace + Clan + Hinder + Noble + Tank + Warrior  (1 team)
+  - Prince, Princess, Valkyrie, Barbarians, Monk, Executioner
+
+Traits: Ace + Clan + Hinder + Superstar + Tank + Undead  (1 team)
+  - Valkyrie, Archer Queen, P.E.K.K.A, Witch, Executioner, Giant Skeleton
+
+Traits: Ace + Clan + Hinder + Superstar + Undead + Warrior  (1 team)
+  - Barbarians, Archer Queen, P.E.K.K.A, Witch, Executioner, Skeleton King
+
+Traits: Ace + Clan + Hinder + Tank + Undead + Warrior  (1 team)
+  - Valkyrie, Barbarians, Monk, Witch, Executioner, Skeleton King
+
+Traits: Ace + Clan + Marksman + Noble + Superstar + Tank  (1 team)
+  - Musketeer, Knight, Archer Queen, Archers, Monk, P.E.K.K.A
+
+Traits: Ace + Clan + Marksman + Superstar + Tank + Titan  (1 team)
+  - Valkyrie, Archers, Giant, Royal Giant, Monk, P.E.K.K.A
+
+Traits: Ace + Clan + Noble + Superstar + Tank + Warrior  (1 team)
+  - Prince, Knight, Barbarians, Archer Queen, Monk, P.E.K.K.A
+
+Traits: Ace + Clan + Superstar + Tank + Undead + Warrior  (1 team)
+  - Barbarians, Archer Queen, Monk, P.E.K.K.A, Skeleton King, Giant Skeleton
+
+Traits: Ace + Dragon + Fire + Hinder + Tank + Undead  (1 team)
+  - Monk, Executioner, Giant Skeleton, Baby Dragon, Skeleton Dragons, Wizard
+
+Traits: Ace + Goblin + Hinder + Marksman + Noble + Superstar  (1 team)
+  - Musketeer, Princess, Goblin Machine, Dart Goblin, P.E.K.K.A, Executioner
+
+Traits: Ace + Goblin + Hinder + Noble + Superstar + Warrior  (1 team)
+  - Goblin Demolisher, Prince, Princess, Goblin Machine, P.E.K.K.A, Executioner
+
+Traits: Ace + Goblin + Hinder + Superstar + Undead + Warrior  (1 team)
+  - Goblin Demolisher, Goblin Machine, P.E.K.K.A, Witch, Executioner, Skeleton King
+
+Traits: Ace + Goblin + Marksman + Noble + Superstar + Tank  (1 team)
+  - Musketeer, Knight, Goblin Machine, Dart Goblin, Monk, P.E.K.K.A
+
+Traits: Ace + Goblin + Noble + Superstar + Tank + Warrior  (1 team)
+  - Goblin Demolisher, Prince, Knight, Goblin Machine, Monk, P.E.K.K.A
+
+Traits: Ace + Goblin + Superstar + Tank + Undead + Warrior  (1 team)
+  - Goblin Demolisher, Goblin Machine, Monk, P.E.K.K.A, Skeleton King, Giant Skeleton
+
+Traits: Ace + Hinder + Marksman + Noble + Superstar + Titan  (1 team)
+  - Musketeer, Princess, Giant, Royal Giant, P.E.K.K.A, Executioner
+
+Traits: Ace + Hinder + Noble + Tank + Undead + Warrior  (2 teams)
+  - Prince, Princess, Monk, Executioner, Skeleton King, Giant Skeleton
+  - Prince, Knight, Monk, Witch, Executioner, Skeleton King
+
+Traits: Ace + Marksman + Noble + Superstar + Tank + Titan  (1 team)
+  - Musketeer, Knight, Giant, Royal Giant, Monk, P.E.K.K.A
+
+Traits: Assassin + Clan + Goblin + Marksman + Noble + Superstar  (1 team)
+  - Goblins, Golden Knight, Musketeer, Goblin Machine, Archer Queen, Archers
+
+Traits: Assassin + Clan + Goblin + Marksman + Noble + Tank  (1 team)
+  - Goblins, Golden Knight, Knight, Valkyrie, Archers, Dart Goblin
+
+Traits: Assassin + Clan + Goblin + Marksman + Noble + Warrior  (2 teams)
+  - Goblins, Goblin Demolisher, Golden Knight, Musketeer, Barbarians, Archers
+  - Goblins, Prince, Golden Knight, Barbarians, Archers, Dart Goblin
+
+Traits: Assassin + Clan + Goblin + Marksman + Tank + Undead  (1 team)
+  - Goblins, Royal Ghost, Valkyrie, Archers, Dart Goblin, Giant Skeleton
+
+Traits: Assassin + Clan + Goblin + Marksman + Undead + Warrior  (1 team)
+  - Goblins, Royal Ghost, Barbarians, Archers, Dart Goblin, Skeleton King
+
+Traits: Assassin + Clan + Goblin + Noble + Superstar + Tank  (1 team)
+  - Goblins, Golden Knight, Knight, Goblin Machine, Valkyrie, Archer Queen
+
+Traits: Assassin + Clan + Goblin + Noble + Superstar + Warrior  (1 team)
+  - Goblins, Prince, Golden Knight, Goblin Machine, Barbarians, Archer Queen
+
+Traits: Assassin + Clan + Goblin + Noble + Tank + Warrior  (1 team)
+  - Goblins, Goblin Demolisher, Golden Knight, Knight, Valkyrie, Barbarians
+
+Traits: Assassin + Clan + Goblin + Superstar + Tank + Undead  (1 team)
+  - Goblins, Royal Ghost, Goblin Machine, Valkyrie, Archer Queen, Giant Skeleton
+
+Traits: Assassin + Clan + Goblin + Superstar + Undead + Warrior  (1 team)
+  - Goblins, Royal Ghost, Goblin Machine, Barbarians, Archer Queen, Skeleton King
+
+Traits: Assassin + Clan + Goblin + Tank + Undead + Warrior  (1 team)
+  - Goblins, Goblin Demolisher, Royal Ghost, Valkyrie, Barbarians, Giant Skeleton
+
+Traits: Assassin + Clan + Marksman + Noble + Tank + Undead  (1 team)
+  - Golden Knight, Royal Ghost, Musketeer, Valkyrie, Archers, Giant Skeleton
+
+Traits: Assassin + Clan + Marksman + Noble + Undead + Warrior  (1 team)
+  - Golden Knight, Royal Ghost, Musketeer, Barbarians, Archers, Skeleton King
+
+Traits: Assassin + Clan + Noble + Tank + Undead + Warrior  (2 teams)
+  - Prince, Golden Knight, Royal Ghost, Valkyrie, Barbarians, Giant Skeleton
+  - Golden Knight, Royal Ghost, Knight, Valkyrie, Barbarians, Skeleton King
+
+Traits: Assassin + Dragon + Fire + Hinder + Noble + Undead  (1 team)
+  - Golden Knight, Royal Ghost, Princess, Baby Dragon, Skeleton Dragons, Wizard
+
+Traits: Assassin + Goblin + Hinder + Marksman + Noble + Undead  (1 team)
+  - Goblins, Royal Ghost, Musketeer, Princess, Dart Goblin, Witch
+
+Traits: Assassin + Goblin + Hinder + Noble + Undead + Warrior  (2 teams)
+  - Goblins, Goblin Demolisher, Prince, Royal Ghost, Princess, Witch
+  - Goblins, Goblin Demolisher, Golden Knight, Princess, Witch, Skeleton King
+
+Traits: Assassin + Goblin + Marksman + Noble + Superstar + Titan  (1 team)
+  - Goblins, Golden Knight, Musketeer, Goblin Machine, Giant, Royal Giant
+
+Traits: Assassin + Goblin + Marksman + Noble + Tank + Undead  (1 team)
+  - Goblins, Royal Ghost, Musketeer, Knight, Dart Goblin, Giant Skeleton
+
+Traits: Assassin + Goblin + Marksman + Noble + Undead + Warrior  (2 teams)
+  - Goblins, Prince, Royal Ghost, Musketeer, Dart Goblin, Skeleton King
+  - Goblin Demolisher, Golden Knight, Royal Ghost, Musketeer, Dart Goblin, Skeleton King
+
+Traits: Assassin + Goblin + Noble + Tank + Undead + Warrior  (2 teams)
+  - Goblins, Goblin Demolisher, Prince, Royal Ghost, Knight, Giant Skeleton
+  - Goblins, Goblin Demolisher, Golden Knight, Knight, Skeleton King, Giant Skeleton
+
+Traits: Clan + Goblin + Marksman + Noble + Superstar + Tank  (1 team)
+  - Musketeer, Knight, Goblin Machine, Valkyrie, Archer Queen, Dart Goblin
+
+Traits: Clan + Goblin + Marksman + Noble + Superstar + Warrior  (2 teams)
+  - Goblin Demolisher, Prince, Musketeer, Goblin Machine, Archer Queen, Archers
+  - Prince, Musketeer, Goblin Machine, Barbarians, Archer Queen, Dart Goblin
+
+Traits: Clan + Goblin + Marksman + Noble + Tank + Warrior  (2 teams)
+  - Goblin Demolisher, Prince, Knight, Valkyrie, Archers, Dart Goblin
+  - Goblin Demolisher, Musketeer, Knight, Valkyrie, Barbarians, Dart Goblin
+
+Traits: Clan + Goblin + Marksman + Superstar + Titan + Warrior  (2 teams)
+  - Goblin Demolisher, Goblin Machine, Barbarians, Archers, Giant, Royal Giant
+  - Goblin Demolisher, Barbarians, Archer Queen, Dart Goblin, Giant, Royal Giant
+
+Traits: Clan + Goblin + Marksman + Tank + Undead + Warrior  (1 team)
+  - Goblin Demolisher, Valkyrie, Archers, Dart Goblin, Skeleton King, Giant Skeleton
+
+Traits: Clan + Goblin + Noble + Superstar + Tank + Warrior  (1 team)
+  - Goblin Demolisher, Prince, Knight, Goblin Machine, Valkyrie, Archer Queen
+
+Traits: Clan + Goblin + Superstar + Tank + Undead + Warrior  (1 team)
+  - Goblin Demolisher, Goblin Machine, Valkyrie, Archer Queen, Skeleton King, Giant Skeleton
+
+Traits: Clan + Hinder + Marksman + Noble + Tank + Undead  (1 team)
+  - Musketeer, Princess, Valkyrie, Archers, Witch, Giant Skeleton
+
+Traits: Clan + Hinder + Marksman + Noble + Undead + Warrior  (1 team)
+  - Musketeer, Princess, Barbarians, Archers, Witch, Skeleton King
+
+Traits: Clan + Hinder + Noble + Tank + Undead + Warrior  (2 teams)
+  - Prince, Princess, Valkyrie, Barbarians, Witch, Giant Skeleton
+  - Princess, Knight, Valkyrie, Barbarians, Witch, Skeleton King
+
+Traits: Clan + Marksman + Noble + Superstar + Tank + Titan  (1 team)
+  - Musketeer, Knight, Valkyrie, Archer Queen, Giant, Royal Giant
+
+Traits: Clan + Marksman + Noble + Superstar + Titan + Warrior  (1 team)
+  - Prince, Musketeer, Barbarians, Archer Queen, Giant, Royal Giant
+
+Traits: Clan + Marksman + Noble + Tank + Undead + Warrior  (2 teams)
+  - Prince, Musketeer, Valkyrie, Archers, Skeleton King, Giant Skeleton
+  - Musketeer, Knight, Barbarians, Archers, Skeleton King, Giant Skeleton
+
+Traits: Dragon + Fire + Hinder + Noble + Tank + Undead  (1 team)
+  - Princess, Knight, Giant Skeleton, Baby Dragon, Skeleton Dragons, Wizard
+
+Traits: Dragon + Fire + Hinder + Noble + Undead + Warrior  (1 team)
+  - Prince, Princess, Skeleton King, Baby Dragon, Skeleton Dragons, Wizard
+
+Traits: Goblin + Hinder + Marksman + Noble + Undead + Warrior  (1 team)
+  - Goblin Demolisher, Musketeer, Princess, Dart Goblin, Witch, Skeleton King
+
+Traits: Goblin + Marksman + Noble + Superstar + Titan + Warrior  (1 team)
+  - Goblin Demolisher, Prince, Musketeer, Goblin Machine, Giant, Royal Giant
+
+Traits: Goblin + Marksman + Noble + Tank + Undead + Warrior  (1 team)
+  - Goblin Demolisher, Musketeer, Knight, Dart Goblin, Skeleton King, Giant Skeleton
+
