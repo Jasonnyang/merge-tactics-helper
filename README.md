@@ -1,7 +1,12 @@
 # Merge Tactics Team Finder
 
-A small CLI for exploring "perfect-stack" team compositions in Clash Royale's
-Merge Tactics minigame (Season 8, May 2026).
+A small tool for exploring "perfect-stack" team compositions in Clash Royale's
+Merge Tactics minigame (Season 8, May 2026). Comes in two flavors:
+
+- **Web UI** — point-and-click site at
+  [jasonnyang.github.io/merge-tactics-helper](https://jasonnyang.github.io/merge-tactics-helper/)
+  (all logic runs client-side, no server)
+- **Python CLI** — `mt.py` for terminal use, scripting, and bulk markdown reports
 
 A **perfect team** is one where every active trait sits at exactly 2-stack:
 
