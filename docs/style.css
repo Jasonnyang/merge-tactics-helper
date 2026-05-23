@@ -1,0 +1,479 @@
+/* ===== Reset & base ===================================================== */
+* { box-sizing: border-box; }
+
+:root {
+  --bg: #0f1115;
+  --bg-elev: #181b22;
+  --bg-elev2: #1f232c;
+  --border: #2a2f3a;
+  --text: #e7e9ee;
+  --text-dim: #9aa3b2;
+  --accent: #60a5fa;
+  --accent-dim: #1e3a8a;
+  --required: #10b981;
+  --excluded: #ef4444;
+  --radius: 10px;
+  --radius-sm: 6px;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+a { color: var(--accent); }
+button { font-family: inherit; }
+
+/* ===== Layout =========================================================== */
+
+header.hero {
+  text-align: center;
+  padding: 48px 20px 24px;
+  background: linear-gradient(180deg, #1a1d24 0%, var(--bg) 100%);
+  border-bottom: 1px solid var(--border);
+}
+
+header.hero h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+header.hero .subtitle {
+  margin: 6px 0 0;
+  color: var(--text-dim);
+  font-size: 1rem;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 20px 64px;
+}
+
+footer {
+  text-align: center;
+  padding: 24px;
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  border-top: 1px solid var(--border);
+}
+
+/* ===== Tabs ============================================================= */
+
+nav.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px 20px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.tab {
+  background: transparent;
+  border: none;
+  color: var(--text-dim);
+  padding: 10px 18px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  transition: color 0.15s, background 0.15s;
+}
+
+.tab:hover { color: var(--text); background: var(--bg-elev); }
+
+.tab.active {
+  color: var(--text);
+  background: var(--bg-elev);
+  border-bottom: 2px solid var(--accent);
+  margin-bottom: -1px;
+}
+
+.tab-panel { display: none; }
+.tab-panel.active { display: block; animation: fadeIn 0.2s ease-out; }
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+/* ===== Panel content ==================================================== */
+
+h2 {
+  font-size: 1.5rem;
+  margin: 0 0 6px;
+  font-weight: 600;
+}
+
+.panel-intro {
+  color: var(--text-dim);
+  margin: 0 0 24px;
+}
+
+.control-block {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  margin-bottom: 16px;
+}
+
+.control-block label {
+  display: block;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-dim);
+  margin-bottom: 8px;
+}
+
+.control-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.control-block select {
+  background: var(--bg-elev2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.control-block .plus { color: var(--text-dim); font-weight: 700; }
+
+.status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  margin-top: 8px;
+}
+
+.status .bonus-troop { color: var(--text); }
+
+.status-excluded { color: var(--excluded); }
+
+.clear-btn {
+  background: transparent;
+  color: var(--text-dim);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.clear-btn:hover { color: var(--text); border-color: var(--text-dim); }
+
+.legend {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  margin-top: 8px;
+}
+
+.legend .dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+
+.legend .dot.req { background: var(--required); }
+.legend .dot.exc { background: var(--excluded); }
+
+/* ===== Troop picker grid =============================================== */
+
+.troop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.troop-card {
+  background: var(--bg-elev2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  transition: all 0.1s;
+  position: relative;
+}
+
+.troop-card:hover { border-color: var(--text-dim); }
+
+.troop-card[data-locked] {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.troop-card[data-locked]:hover { border-color: var(--border); }
+
+.troop-card.is-required {
+  border-color: var(--required);
+  background: rgba(16, 185, 129, 0.08);
+}
+
+.troop-card.is-required::before {
+  content: "✓";
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  color: var(--required);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.troop-card.is-excluded {
+  border-color: var(--excluded);
+  background: rgba(239, 68, 68, 0.08);
+  opacity: 0.7;
+}
+
+.troop-card.is-excluded::before {
+  content: "✕";
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  color: var(--excluded);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.troop-card.is-excluded .troop-card-name { text-decoration: line-through; }
+
+.troop-card-name {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+  padding-right: 14px;
+}
+
+.troop-card-traits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.locked-label {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  font-size: 0.7rem;
+  color: var(--text-dim);
+}
+
+/* ===== Trait badge ====================================================== */
+
+.trait-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--c, #666);
+  color: #fff;
+  white-space: nowrap;
+  text-shadow: 0 0 2px rgba(0,0,0,0.35);
+}
+
+.mini-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-left: 3px;
+}
+
+/* ===== Results ========================================================== */
+
+.results-block {
+  margin-top: 24px;
+}
+
+.results-block h3 {
+  font-size: 1rem;
+  margin: 24px 0 8px;
+  color: var(--text-dim);
+}
+
+.summary {
+  color: var(--text-dim);
+  font-size: 0.9rem;
+  margin: 8px 0 16px;
+  padding: 8px 12px;
+  background: var(--bg-elev);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--accent);
+}
+
+.result-mode {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--required);
+  margin: 12px 0;
+}
+
+.result-mode.warn { color: #f59e0b; }
+.result-mode.error { color: var(--excluded); }
+
+.reason, .fallback-explainer {
+  background: var(--bg-elev);
+  border-left: 3px solid var(--accent);
+  padding: 10px 14px;
+  margin: 8px 0;
+  font-size: 0.9rem;
+  color: var(--text);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.empty {
+  background: var(--bg-elev);
+  border: 1px dashed var(--border);
+  padding: 24px;
+  text-align: center;
+  color: var(--text-dim);
+  border-radius: var(--radius);
+}
+
+/* Team group card */
+.team-group {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  margin-bottom: 10px;
+}
+
+.trait-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.roster-count {
+  margin-left: 6px;
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  font-weight: 500;
+}
+
+.rosters { display: flex; flex-direction: column; gap: 6px; }
+
+.roster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px;
+  background: var(--bg-elev2);
+  border-radius: var(--radius-sm);
+}
+
+.troop-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 4px 10px;
+  font-size: 0.85rem;
+}
+
+.troop-chip .troop-name { font-weight: 500; }
+.troop-chip .troop-traits { display: inline-flex; gap: 2px; }
+
+/* ===== Sweep table ====================================================== */
+
+.sweep-table {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 6px;
+  margin: 8px 0 24px;
+}
+
+.sweep-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+  font-size: 0.85rem;
+}
+
+.sweep-count {
+  margin-left: auto;
+  font-weight: 600;
+  background: var(--accent-dim);
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+}
+
+.dup-note {
+  margin-left: auto;
+  color: var(--text-dim);
+  font-size: 0.75rem;
+  font-style: italic;
+}
+
+/* ===== Roster tab ======================================================= */
+
+.roster-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 10px;
+}
+
+.roster-grid .troop-card { cursor: default; }
+.roster-grid .troop-card:hover { border-color: var(--border); }
+
+/* ===== About / explainer ================================================ */
+
+.about-content { line-height: 1.65; max-width: 720px; }
+.about-content p { margin: 0 0 14px; }
+.about-content strong { color: var(--text); }
+.about-content code {
+  background: var(--bg-elev2);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+/* ===== Responsive ======================================================= */
+
+@media (max-width: 600px) {
+  header.hero { padding: 28px 16px 16px; }
+  header.hero h1 { font-size: 1.5rem; }
+  main { padding: 16px 12px 48px; }
+  nav.tabs { padding: 10px 12px 0; }
+  .tab { padding: 8px 12px; font-size: 0.85rem; }
+  .troop-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+}

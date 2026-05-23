@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Merge Tactics Team Finder</title>
+  <meta name="description" content="Find perfect-stack team comps for Clash Royale's Merge Tactics minigame.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <h1>Merge Tactics Team Finder</h1>
+    <p class="subtitle">Perfect-stack team comps for Clash Royale's Merge Tactics minigame (Season 8)</p>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="lookup">Lookup</button>
+    <button class="tab" data-tab="seventh">7th Troop</button>
+    <button class="tab" data-tab="all">All Teams</button>
+    <button class="tab" data-tab="sweep">Trait Sweep</button>
+    <button class="tab" data-tab="roster">Roster</button>
+    <button class="tab" data-tab="about">About</button>
+  </nav>
+
+  <main>
+    <!-- ============ Lookup ============ -->
+    <section id="lookup" class="tab-panel active">
+      <h2>Lookup by Troops</h2>
+      <p class="panel-intro">Pick 1 or 2 troops you want to build around. Optionally exclude troops you don't have.</p>
+
+      <div class="control-block">
+        <label>Select troops</label>
+        <p class="legend">
+          <span class="dot req"></span> click once to <strong>require</strong> &nbsp;·&nbsp;
+          <span class="dot exc"></span> click again to <strong>exclude</strong> &nbsp;·&nbsp;
+          click once more to clear
+        </p>
+        <div class="control-row" style="margin-top:6px;">
+          <button id="lookup-clear" class="clear-btn">Clear all</button>
+        </div>
+        <div id="lookup-picker" class="troop-grid"></div>
+        <div id="lookup-status" class="status"></div>
+      </div>
+
+      <div class="results-block">
+        <div id="lookup-results"></div>
+      </div>
+    </section>
+
+    <!-- ============ Seventh ============ -->
+    <section id="seventh" class="tab-panel">
+      <h2>7th Troop with Random Traits</h2>
+      <p class="panel-intro">Some Merge Tactics modes give you a bonus 7th troop with two random traits. Pick those traits to see every 6-troop base that completes a perfect 7-trait team. When that's impossible, falls back to 6-trait teams that already cover both traits.</p>
+
+      <div class="control-block">
+        <label>7th troop's two random traits</label>
+        <div class="control-row">
+          <select id="seventh-a"></select>
+          <span class="plus">+</span>
+          <select id="seventh-b"></select>
+        </div>
+      </div>
+
+      <div class="control-block">
+        <label>Filter the 6-troop base (optional)</label>
+        <p class="legend">
+          <span class="dot req"></span> require &nbsp;·&nbsp;
+          <span class="dot exc"></span> exclude &nbsp;·&nbsp;
+          click again to clear
+        </p>
+        <div class="control-row" style="margin-top:6px;">
+          <button id="seventh-clear" class="clear-btn">Clear all</button>
+        </div>
+        <div id="seventh-picker" class="troop-grid"></div>
+        <div id="seventh-status" class="status"></div>
+      </div>
+
+      <div class="results-block">
+        <div id="seventh-results"></div>
+      </div>
+    </section>
+
+    <!-- ============ All ============ -->
+    <section id="all" class="tab-panel">
+      <h2>All Perfect 6-Troop Teams</h2>
+      <p class="panel-intro">Every valid perfect-stack 6-troop composition (Goblin trait filtered out).</p>
+      <div class="results-block">
+        <div id="all-results"></div>
+      </div>
+    </section>
+
+    <!-- ============ Sweep ============ -->
+    <section id="sweep" class="tab-panel">
+      <h2>7th Troop Trait Pair Sweep</h2>
+      <p class="panel-intro">For each possible 7th-troop trait pair, the number of valid 6-troop bases. Use this to spot the rolls worth building around.</p>
+      <div class="results-block">
+        <div id="sweep-results"></div>
+      </div>
+    </section>
+
+    <!-- ============ Roster ============ -->
+    <section id="roster" class="tab-panel">
+      <h2>Troop Roster</h2>
+      <p class="panel-intro">The 26 troops in the current pool with their two traits each.</p>
+      <div class="results-block">
+        <div id="roster-results"></div>
+      </div>
+    </section>
+
+    <!-- ============ About ============ -->
+    <section id="about" class="tab-panel">
+      <h2>About</h2>
+      <div class="about-content">
+        <p>This tool finds <strong>perfect-stack team compositions</strong> for Clash Royale's <strong>Merge Tactics</strong> minigame (Season 8, May 2026).</p>
+
+        <p>A <strong>perfect team</strong> activates every present trait at exactly 2-stack — no slack and no wasted slots:</p>
+        <ul>
+          <li><strong>6 troops</strong> × 2 traits each = 12 trait slots → 6 active traits at 2/2.</li>
+          <li><strong>7 troops</strong> × 2 traits each = 14 trait slots → 7 active traits at 2/2 (one troop is the bonus 7th with two random traits you supply).</li>
+        </ul>
+
+        <p>The <strong>Goblin trait is excluded</strong> as a useless filter — any team that activates it is hidden from results.</p>
+
+        <p>For impossible 7th-troop rolls (about half of the 78 non-Goblin trait pairs), the tool falls back to a 6-trait perfect team that already covers both of the 7th's traits — adding your 7th then pushes those two traits from 2-stack to 3-stack, which is often a stronger buff tier.</p>
+
+        <p>All computation runs in your browser. There's no server. Source: <a href="https://github.com/Jasonnyang/merge-tactics-helper">github.com/Jasonnyang/merge-tactics-helper</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Open-source on <a href="https://github.com/Jasonnyang/merge-tactics-helper">GitHub</a> · Clash Royale and Merge Tactics are trademarks of Supercell</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
